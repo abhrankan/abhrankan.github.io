@@ -29,12 +29,12 @@ The goal is signal.
 
 | Project | Mirrors | Description |
 |---------|---------|-------------|
-| **Deergrit** | [Onion](http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/deergrit/) · [SegFault](http://ftk4x6klwl5uwkgk75smxlod5hvxy4ayjct42vicubivznxjx5fyilyd.onion/deergrit/) | Knowledge archive focused on digital systems and technical literacy |
-| **FantasyCrop** | [Onion](http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/fantasycrop/) · [SegFault](http://ftk4x6klwl5uwkgk75smxlod5hvxy4ayjct42vicubivznxjx5fyilyd.onion/fantasycrop/) | Static web laboratory exploring minimal attack surfaces |
-| **Flatspoil** | [Onion](http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/flatspoil/) · [SegFault](http://ftk4x6klwl5uwkgk75smxlod5hvxy4ayjct42vicubivznxjx5fyilyd.onion/flatspoil/) | Plain explanations for topics often hidden beneath jargon |
-| **Luggage Ice** | [Onion](http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/luggageice/) · [SegFault](http://senpjoekkf4hlth6ej5lyqoizi62ois6u44zpd5vucuzo3w4sz4tw3qd.onion/luggageice/) | Essays on architecture, restraint, and long-term design |
-| **RallyMean** | [Onion](http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/rallymean/) · [SegFault](http://senpjoekkf4hlth6ej5lyqoizi62ois6u44zpd5vucuzo3w4sz4tw3qd.onion/rallymean/) | Interactive signal environment — observation is encouraged |
-| **Videoonly** | [Onion](http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/videoonly/) · [SegFault](http://ftk4x6klwl5uwkgk75smxlod5hvxy4ayjct42vicubivznxjx5fyilyd.onion/videoonly/) | Anonymous confession archive with PGP-only submissions |
+| **Deergrit** | [Onion](http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/deergrit/) · [Segfault](http://ftk4x6klwl5uwkgk75smxlod5hvxy4ayjct42vicubivznxjx5fyilyd.onion/deergrit/) | Knowledge archive focused on digital systems and technical literacy |
+| **FantasyCrop** | [Onion](http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/fantasycrop/) · [Segfault](http://ftk4x6klwl5uwkgk75smxlod5hvxy4ayjct42vicubivznxjx5fyilyd.onion/fantasycrop/) | Static web laboratory exploring minimal attack surfaces |
+| **Flatspoil** | [Onion](http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/flatspoil/) · [Segfault](http://ftk4x6klwl5uwkgk75smxlod5hvxy4ayjct42vicubivznxjx5fyilyd.onion/flatspoil/) | Plain explanations for topics often hidden beneath jargon |
+| **Luggage Ice** | [Onion](http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/luggageice/) · [Segfault](http://senpjoekkf4hlth6ej5lyqoizi62ois6u44zpd5vucuzo3w4sz4tw3qd.onion/luggageice/) | Essays on architecture, restraint, and long-term design |
+| **RallyMean** | [Onion](http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/rallymean/) · [Segfault](http://senpjoekkf4hlth6ej5lyqoizi62ois6u44zpd5vucuzo3w4sz4tw3qd.onion/rallymean/) | Interactive signal environment — observation is encouraged |
+| **Videoonly** | [Onion](http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/videoonly/) · [Segfault](http://ftk4x6klwl5uwkgk75smxlod5hvxy4ayjct42vicubivznxjx5fyilyd.onion/videoonly/) | Anonymous confession archive with PGP-only submissions |
 
 > Access to hidden services requires the Tor Browser: https://www.torproject.org/download/
 >
