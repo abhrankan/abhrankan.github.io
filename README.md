@@ -37,6 +37,8 @@ The goal is signal.
 | [Videoonly](http://ftk4x6klwl5uwkgk75smxlod5hvxy4ayjct42vicubivznxjx5fyilyd.onion/videoonly/) | Anonymous confession archive with PGP-only submissions |
 
 > Access to hidden services requires the Tor Browser: https://www.torproject.org/download/
+>
+> Onion mirror of this index: `http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/`
 
 ---
 
