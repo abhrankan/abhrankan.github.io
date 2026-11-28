@@ -29,12 +29,12 @@ The goal is signal.
 
 | Project | Description |
 |----------|-------------|
-| [Deergrit](http://ftk4x6klwl5uwkgk75smxlod5hvxy4ayjct42vicubivznxjx5fyilyd.onion/deergrit/) | Knowledge archive focused on digital systems and technical literacy |
-| [FantasyCrop](http://ftk4x6klwl5uwkgk75smxlod5hvxy4ayjct42vicubivznxjx5fyilyd.onion/fantasycrop/) | Static web laboratory exploring minimal attack surfaces |
-| [Flatspoil](http://ftk4x6klwl5uwkgk75smxlod5hvxy4ayjct42vicubivznxjx5fyilyd.onion/flatspoil/) | Plain explanations for topics often hidden beneath jargon |
-| [Luggage Ice](http://senpjoekkf4hlth6ej5lyqoizi62ois6u44zpd5vucuzo3w4sz4tw3qd.onion/luggageice/) | Essays on architecture, restraint, and long-term design |
-| [RallyMean](http://senpjoekkf4hlth6ej5lyqoizi62ois6u44zpd5vucuzo3w4sz4tw3qd.onion/rallymean/) | Interactive signal environment — observation is encouraged |
-| [Videoonly](http://ftk4x6klwl5uwkgk75smxlod5hvxy4ayjct42vicubivznxjx5fyilyd.onion/videoonly/) | Anonymous confession archive with PGP-only submissions |
+| [Deergrit](http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/deergrit/) | Knowledge archive focused on digital systems and technical literacy |
+| [FantasyCrop](http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/fantasycrop/) | Static web laboratory exploring minimal attack surfaces |
+| [Flatspoil](http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/flatspoil/) | Plain explanations for topics often hidden beneath jargon |
+| [Luggage Ice](http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/luggageice/) | Essays on architecture, restraint, and long-term design |
+| [RallyMean](http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/rallymean/) | Interactive signal environment — observation is encouraged |
+| [Videoonly](http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/videoonly/) | Anonymous confession archive with PGP-only submissions |
 
 > Access to hidden services requires the Tor Browser: https://www.torproject.org/download/
 >
